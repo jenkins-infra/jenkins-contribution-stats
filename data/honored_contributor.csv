@@ -1,2 +1,2 @@
 "RUN_DATE", "MONTH", "GH_HANDLE", "FULL_NAME", "COMPANY", "GH_HANDLE_URL", "GH_HANDLE_AVATAR", "NBR_PR", "REPOSITORIES"
-"2026-12-02T04-55-24Z", "2026-11", "cblomqvist", "Christer Blomqvist", "", "https://github.com/cblomqvist", "https://avatars.githubusercontent.com/u/2195144?v=4", "1", "jenkinsci/active-directory-plugin"
+"2026-12-03T09-22-57Z", "2026-11", "lewisbirks", "Lewis Birks", "@KainosSoftwareLtd", "https://github.com/lewisbirks", "https://avatars.githubusercontent.com/u/22620804?u=1461b7b4d21ee3942c4d4112aa0e6f9a80d4b1a9&v=4", "10", "jenkinsci/dark-theme-plugin jenkinsci/catppuccin-theme-plugin jenkinsci/solarized-theme-plugin jenkinsci/theme-manager-plugin jenkinsci/dracula-theme-plugin"
