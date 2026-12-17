@@ -1,2 +1,2 @@
 "RUN_DATE", "MONTH", "GH_HANDLE", "FULL_NAME", "COMPANY", "GH_HANDLE_URL", "GH_HANDLE_AVATAR", "NBR_PR", "REPOSITORIES"
-"2026-12-16T18-19-46Z", "2026-11", "sileht", "Mehdi ABAAKOUK", "@Mergifyio", "https://github.com/sileht", "https://avatars.githubusercontent.com/u/200878?u=b989f93e1658cc34eccbf0b4d38c9eb660368768&v=4", "7", "jenkinsci/mergify-plugin"
+"2026-12-17T14-35-00Z", "2026-11", "dasteg", "dasteg", "", "https://github.com/dasteg", "https://avatars.githubusercontent.com/u/3967403?v=4", "1", "jenkinsci/build-monitor-plugin"
