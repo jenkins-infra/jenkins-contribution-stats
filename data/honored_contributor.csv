@@ -1,2 +1,2 @@
 "RUN_DATE", "MONTH", "GH_HANDLE", "FULL_NAME", "COMPANY", "GH_HANDLE_URL", "GH_HANDLE_AVATAR", "NBR_PR", "REPOSITORIES"
-"2026-12-26T14-26-12Z", "2026-11", "tembleking", "Fede Barcelona", "Sysdig", "https://github.com/tembleking", "https://avatars.githubusercontent.com/u/2988780?u=49fe65e3eff561b0cbebb19ce23e51178df49143&v=4", "3", "jenkinsci/sysdig-secure-plugin"
+"2026-12-27T14-46-34Z", "2026-11", "ptomanRH", "Petr Toman", "", "https://github.com/ptomanRH", "https://avatars.githubusercontent.com/u/193603976?u=46fde1183f07f456b4b0a75f5c5351cd63fd8212&v=4", "1", "jenkinsci/redhat-dependency-analytics-plugin"
