@@ -1,44 +1,43 @@
 # Top Commenters
 
 Extraction of the 35 top (non-bot) commenters 
-over the 12 months before "2026-12".
+over the 12 months before "2027-01".
 
 
 | Commenter       | Total_Comments |
 | --------------- | -------------: |
-| MarkEWaite      |           1832 |
-| timja           |           1698 |
-| krisstern       |           1594 |
-| lemeurherve     |           1520 |
-| dduportal       |           1438 |
-| jglick          |           1314 |
-| uhafner         |            610 |
-| mawinter69      |            523 |
-| jtnord          |            508 |
-| gbhat618        |            479 |
-| berviantoleo    |            400 |
-| daniel-beck     |            390 |
-| jonesbusy       |            380 |
-| janfaracik      |            247 |
-| Vatsal-Verma    |            226 |
-| akash-manna-sky |            225 |
-| rsandell        |            177 |
-| jimklimov       |            175 |
-| DecodeX15       |            160 |
-| alecharp        |            152 |
-| mPokornyETM     |            142 |
+| MarkEWaite      |           1921 |
+| timja           |           1842 |
+| krisstern       |           1730 |
+| lemeurherve     |           1472 |
+| dduportal       |           1305 |
+| jglick          |           1212 |
+| uhafner         |            641 |
+| jonesbusy       |            507 |
+| gbhat618        |            480 |
+| mawinter69      |            463 |
+| jtnord          |            442 |
+| berviantoleo    |            422 |
+| daniel-beck     |            292 |
+| janfaracik      |            268 |
+| Vatsal-Verma    |            230 |
+| ayyYoSam        |            212 |
+| rsandell        |            202 |
+| mPokornyETM     |            196 |
+| Aarav-Singh2007 |            183 |
+| akash-manna-sky |            182 |
+| cnu1812         |            173 |
+| jimklimov       |            172 |
 | slide           |            140 |
-| ArpanC6         |            138 |
-| Aarav-Singh2007 |            135 |
-| PratikMane0112  |            132 |
-| judovana        |            126 |
-| AppVeyorBot     |            125 |
-| jayfranco999    |            123 |
-| ayyYoSam        |            116 |
-| zbynek          |             99 |
-| gounthar        |             99 |
-| StefanSpieker   |             96 |
-| panicking       |             95 |
-| olamy           |             91 |
-| adityajalkhare  |             87 |
-| shenxianpeng    |             87 |
+| ArpanC6         |            139 |
+| judovana        |            137 |
+| iamrajiv        |            127 |
+| PratikMane0112  |            127 |
+| palSayan1000    |            123 |
+| kamphaus        |            121 |
+| jayfranco999    |            119 |
+| alecharp        |            118 |
+| LakshyaBagani   |            117 |
+| vidhumahajan    |            113 |
+| HerambInamke    |            111 |
+| shenxianpeng    |            108 |
