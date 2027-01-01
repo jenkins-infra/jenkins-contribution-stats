@@ -1,2 +1,2 @@
 "RUN_DATE", "MONTH", "GH_HANDLE", "FULL_NAME", "COMPANY", "GH_HANDLE_URL", "GH_HANDLE_AVATAR", "NBR_PR", "REPOSITORIES"
-"2026-12-31T15-41-41Z", "2026-11", "kpunia306", "", "", "https://github.com/kpunia306", "https://avatars.githubusercontent.com/u/196219335?v=4", "8", "jenkinsci/jenkins jenkinsci/mcp-server-plugin"
+"2027-01-01T16-00-58Z", "2026-12", "pkasprzyk-starfish", "Piotr Kasprzyk", "", "https://github.com/pkasprzyk-starfish", "https://avatars.githubusercontent.com/u/212667338?u=0346840d0bd0fa6fcf16417145fa502d6d4c79a1&v=4", "1", "jenkinsci/github-pr-comment-build-plugin"
